@@ -1,4 +1,7 @@
-#include<stdio.h>
-int main(){
-    printf("hi i am satwik!!")
+#include <stdio.h>
+
+int main() {
+    printf("Hello World\n");
+    printf("Welcome to Git Workshop\n");
+    return 0;
 }
